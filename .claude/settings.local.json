@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(gh api:*)",
+      "Bash(curl -s https://api.github.com/repos/Avinash9271/ipl-dv/contents/)",
+      "Bash(python3 -c \"import sys,json; [print\\(f[''''name'''']\\) for f in json.loads\\(sys.stdin.read\\(\\)\\)]\")",
+      "Bash(python3:*)",
+      "Bash(git clone:*)",
+      "Bash(npx:*)",
+      "Bash(npm install:*)",
+      "Read(//Users/Teaching/.nvm/versions/**)",
+      "Bash(brew list:*)",
+      "Bash(brew install:*)",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(/opt/homebrew/bin/brew install:*)",
+      "Read(//usr/local/**)",
+      "Read(//usr/local/Cellar/**)",
+      "Bash(/usr/local/bin/node --version 2>&1)",
+      "Bash(tar -xzf /tmp/node20.tar.gz -C /tmp)",
+      "Bash(mkdir -p ~/.local/bin)",
+      "Bash(ln -sf /tmp/node-v20.18.0-darwin-arm64/bin/node ~/.local/bin/node)",
+      "Bash(ln -sf /tmp/node-v20.18.0-darwin-arm64/bin/npm ~/.local/bin/npm)",
+      "Bash(ln -sf /tmp/node-v20.18.0-darwin-arm64/bin/npx ~/.local/bin/npx)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\")",
+      "Bash(lsof:*)",
+      "Bash(gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  },
+  "spinnerTipsEnabled": true
+}
